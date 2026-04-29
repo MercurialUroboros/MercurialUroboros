@@ -1,9 +1,9 @@
 # Cristiano Soleti
 
-**Senior Frontend & Game Developer** · Brindisi, Puglia, Italy
+**Senior Software Developer** with a knack for frontend and game development · Brindisi, Puglia, Italy
 🌐 [cristianosoleti.dev](https://cristianosoleti.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/cristiano-soleti-aaab08127/)
 
-I build performant web apps and browser-based games. 9+ years shipping production code for startups and studios across Europe.
+I'm a software engineer who builds performant web apps and browser-based games. 9+ years shipping production code for startups and studios across Europe.
 
 Computer Science, University of Turin. Working with teams across Italy, Malta and the UK since 2015 — multiplayer casino games, AI-powered sports platforms, editorial products, SaaS frontends.
 
